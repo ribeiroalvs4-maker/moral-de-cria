@@ -1,0 +1,6 @@
+{
+  "name": "Moral de Cria",
+  "description": "Website editorial e sistema de agendamento da barbearia Moral de Cria — cultura urbana e minimalismo premium no Rio de Janeiro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
